@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.tengerdrive.launcher'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.tengerdrive.launcher'
+        minSdk 26
+        targetSdk 28
+        versionCode 2
+        versionName '1.1'
+    }
+}
